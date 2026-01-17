@@ -1,0 +1,30 @@
+.app {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+.card {
+  box-shadow: 5px 5px 10px #000;
+
+}
+
+.card:hover {
+
+  box-shadow: 5px 5px 10px;
+}
+
+.banner {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 800px;
+}
+
+.sombra{
+  
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding-left: 100px;
+  height: 100vh;
+}
